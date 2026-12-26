@@ -17,7 +17,6 @@ Release Engineer at Projectim, **Omsk, Russia**<br>
 - 🌍 [**as-skill**](https://github.com/alexeyshishin/as-skill) — skills, agents and hooks for AI coding agents (Claude Code, Codex, Cursor, OpenCode), installed via a Go CLI;
 - 🌍 [**as-mlops-platform**](https://github.com/alexeyshishin/as-mlops-platform) — MLOps on a single K3s cluster: intent classifier training, serving, web UI, GitOps delivery;
 - 🌍 [**as-gitverse-api**](https://github.com/alexeyshishin/as-gitverse-api) — Go CLI for the Gitverse API: bulk repo operations, webhooks, users and organizations;
-- 🌍 [**as-orca-plugins**](https://github.com/alexeyshishin/as-orca-plugins) — plugins for Orca ADE, starting with an Obsidian-style live Markdown preview;
 - 🌍 [**as-scraper**](https://github.com/alexeyshishin/as-scraper) — OmSU scraper: Google Calendar sync and HTML analytics reports.
 
 ### Talks

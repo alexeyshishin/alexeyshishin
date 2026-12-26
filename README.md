@@ -20,5 +20,10 @@ Release Engineer at Projectim, **Omsk, Russia**<br>
 - 🌍 [**as-orca-plugins**](https://github.com/alexeyshishin/as-orca-plugins) — plugins for Orca ADE, starting with an Obsidian-style live Markdown preview;
 - 🌍 [**as-scraper**](https://github.com/alexeyshishin/as-scraper) — OmSU scraper: Google Calendar sync and HTML analytics reports.
 
+### Talks
+
+- 🇷🇺 [**Explosive C4 Diagram**](https://github.com/alexeyshishin/as-presentation/blob/main/presentations/01.explosive-c4-diagram-21-06-2026/slides.pdf)
+- 🇷🇺 [**DevOps without myths**](https://github.com/alexeyshishin/as-presentation/blob/main/presentations/02.devops-without-myths-04-08-2026/slides.pdf)
+- 🌍 [**Security Pipeline**](https://github.com/alexeyshishin/as-presentation/blob/main/presentations/03.security-pipeline-25-12-2026/slides.pdf)
 
 ---

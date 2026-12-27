@@ -21,8 +21,8 @@ Release Engineer at Projectim, **Omsk, Russia**<br>
 
 ### Talks
 
-- 🇷🇺 [**Explosive C4 Diagram**](https://github.com/alexeyshishin/as-presentation/blob/main/presentations/01.explosive-c4-diagram-21-06-2026/slides.pdf)
-- 🇷🇺 [**DevOps without myths**](https://github.com/alexeyshishin/as-presentation/blob/main/presentations/02.devops-without-myths-04-08-2026/slides.pdf)
-- 🌍 [**Security Pipeline**](https://github.com/alexeyshishin/as-presentation/blob/main/presentations/03.security-pipeline-25-12-2026/slides.pdf)
+- 🇷🇺 [**Explosive C4 Diagram**](https://github.com/alexeyshishin/as-presentation/blob/main/presentations/01.explosive-c4-diagram-21-06-2026/slides.pdf) — Student Labs 2026, Russia
+- 🇷🇺 [**DevOps without myths**](https://github.com/alexeyshishin/as-presentation/blob/main/presentations/02.devops-without-myths-04-08-2026/slides.pdf) — LabFest 2026, Russia
+- 🌍 [**Security Pipeline**](https://github.com/alexeyshishin/as-presentation/blob/main/presentations/03.security-pipeline-25-12-2026/slides.pdf) — CNSP project at FTN, Serbia
 
 ---
